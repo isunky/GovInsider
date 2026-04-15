@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Runtime outputs
+logs/
+output/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
